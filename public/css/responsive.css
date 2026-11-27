@@ -1,0 +1,1625 @@
+/* ==========================================
+    MÓVILES GRANDES / PHABLETS
+   Pantallas de 480px (30em) hasta 767px (47.9375em)
+   ========================================== */
+@media screen and (min-width: 320px) {
+    /* LOGIN */
+    #loader-logo{
+        width: 300px;
+    }
+
+    .container-login{
+        width: 100%;
+        min-height: 100vh; 
+    }
+    .encabezado-login{
+        padding: 25px;
+    }
+
+    .encabezado-register-pc{
+        display: none;
+    }
+
+   .encabezado-login h3{
+        background-color: #D62828; 
+        padding:5px; 
+        margin-bottom: 10px;
+        width: 115px
+    }
+
+    .form-login{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: fixed;
+        top: 25%;
+        left: 6%;
+        width: 77%;
+        border-radius: 20px;
+        padding: 20px;
+        background-color: #FFFFFF; 
+        z-index: 1000;
+    }
+
+    .form-register{
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 94%;
+        margin: -30px auto 24px;
+        box-sizing: border-box;
+        border-radius: 20px;
+        padding: 20px;
+        background-color: #FFFFFF; 
+    }
+
+    .contraseña{
+        text-decoration: none; 
+        color: #4A5568; margin:0; 
+        font-size: 12px; 
+        margin-left: 50%
+    }
+
+    .btn-down{
+        display: none;
+    }
+
+    .info{
+        display: none;
+    }
+
+    .pata{
+        display: none;
+    }
+
+    .pie{
+        display: flex;
+        margin-top: auto;      /* lo empuja al final de la pantalla */
+        padding: 0 20px 10px;
+        justify-content: center;
+        align-items: center;
+        font-size: 12px;
+        color: #5B6678;
+    }
+
+    .encabezado-btn{
+        display: flex; 
+        gap: 5px; 
+        list-style:none; 
+        justify-content: center; 
+        align-items:center
+    }
+    .encabezado-btn-pc{
+        display: none;
+    }
+
+    .navbar {
+        width: 95%;          
+        border-radius: 20px;
+        position: fixed;
+        justify-content: center;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%) translateY(0);
+        z-index: 1000;
+        display: flex;
+        list-style: none;
+        padding: 5px;
+        background-color: rgba(255, 255, 255, 1); /* Corregido el rgba(255,255,255,255) inválido */
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.527);
+        transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+        opacity: 1;
+    }
+
+    .navbar-menu {
+        width: 90%;
+    }
+
+    .navbar .nav {
+        align-items: stretch;
+        justify-content: space-evenly;
+        width: 100%;
+        gap: 0;
+    }
+
+    .navbar .nav-link {
+        display: flex;
+        justify-content: center;
+        flex: 1 1 0;
+        min-width: 0;
+        padding: 8px 1px;
+        text-align: center;
+    }
+
+    .navbar .none {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        
+    }
+
+    .contenedor-navbar {
+        position: fixed;
+        inset: 0; 
+        margin-right: 10px;
+        margin-top: 72px;
+        display: flex;
+        justify-content: right;
+        align-items: flex-start;
+        z-index: 1000;
+        pointer-events: none;
+    }
+
+    .navbar.oculto {
+        transform: translateX(-50%) translateY(120px); 
+        opacity: 0;
+        pointer-events: none; /* Evita clics accidentales cuando esté invisible */
+    }
+
+    .img-navbar img{
+        display: none;
+    }
+
+    .none1{
+        display: none;
+    }
+
+    .container-pc{
+        display: none;
+    }
+    /* EQUIPOS CARD */
+
+    /* Tarjeta */
+    .equipo-card {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        padding: 24px;
+        width: 77%;
+        background: #fff;
+        border-radius: 12px;
+        border-left: 4px solid #0B5FC4;
+        box-shadow: 0 2px 10px rgba(10, 31, 68, 0.08);
+        color: #0A1F44;
+    }
+
+    /* Color de la barra lateral según el estado */
+    .equipo-card--en-reparacion { border-left-color: #0B5FC4; }
+    .equipo-card--en-diagnostico { border-left-color: #D97706; }
+    .equipo-card--listo          { border-left-color: #16A34A; }
+
+    /* Encabezado */
+    .equipo-card__encabezado {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .equipo-card__orden {
+        display: block;
+        font-size: 12px;
+        font-weight: 600;
+        color: #5B6678;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+
+    .equipo-card__nombre {
+        margin: 0;
+        font-family: 'Barlow Condensed', sans-serif;
+        font-style: italic;
+        font-weight: 800;
+        font-size: 28px;
+        line-height: 1.15;
+    }
+
+    /* Etiqueta de estado */
+    .estado {
+        flex: none;
+        padding: 5px 12px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    .estado--en-reparacion  { background: #E6EFFB; color: #0B5FC4; }
+    .estado--en-diagnostico { background: #FEF3C7; color: #8A4B08; }
+    .estado--listo          { background: #E8F7EE; color: #0E6B38; }
+
+    /* Avance */
+    .equipo-card__avance-texto {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 6px;
+        font-size: 15px;
+    }
+
+    .equipo-card__avance-texto span { color: #4A5568; }
+
+    .barra {
+        height: 8px;
+        background: #E3E8EF;
+        border-radius: 999px;
+        overflow: hidden;
+    }
+
+    .barra__relleno {
+        height: 100%;
+        background: #0B5FC4;
+        border-radius: 999px;
+        transition: width 0.4s ease;
+    }
+
+    /* Entrega */
+    .equipo-card__entrega {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 12px;
+        background: #F4F6F9;
+        border-radius: 8px;
+        font-size: 15px;
+        color: #4A5568;
+    }
+
+    .equipo-card__entrega i { color: #0B5FC4; font-size: 18px; }
+    .equipo-card__entrega strong { color: #0A1F44; }
+
+    /* Botón */
+    .equipo-card__boton {
+        margin-top: auto;               /* lo empuja al fondo si una tarjeta es más alta */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 48px;
+        border: 1.5px solid #0B5FC4;
+        border-radius: 8px;
+        background: #fff;
+        color: #0B5FC4;
+        font-weight: 600;
+        font-size: 16px;
+        text-decoration: none;
+        transition: background 0.15s;
+    }
+
+    .equipo-card__boton:hover { background: #F0F6FD; }
+
+    .equipo-card__boton:focus-visible {
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(11, 95, 196, 0.25);
+    }
+
+    /* TRACKING */
+    /* Tarjeta */
+    .buscador {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        padding: 20px;
+        width: 100%;
+        border-radius: 10px;
+        background-color: white;
+        box-shadow: 0 2px 10px rgba(10, 31, 68, 0.08);
+        color: #0A1F44;
+    }
+
+    /* Etiqueta */
+    .buscador__etiqueta {
+        font-size: 15px;
+        font-weight: 600;
+        color: #0A1F44;
+    }
+
+    /* Campo + botón: en el teléfono van uno debajo del otro */
+    .buscador__fila {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    /* Campo con ícono */
+    .buscador__campo {
+        position: relative;
+        flex: 1;
+    }
+
+    .buscador__campo i {
+        position: absolute;
+        left: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #5B6678;
+        font-size: 18px;
+        pointer-events: none;
+    }
+
+    .buscador__input {
+        width: 100%;
+        height: 50px;
+        box-sizing: border-box;
+        padding: 0 14px 0 46px;
+        border: 1.5px solid #CBD2DC;
+        border-radius: 8px;
+        background: #fff;
+        color: #0A1F44;
+        font-family: 'Barlow', sans-serif;
+        font-size: 17px;
+    }
+
+    .buscador__input::placeholder { color: #5B6678; }
+
+    .buscador__input:focus {
+        outline: none;
+        border-color: #0B5FC4;
+        box-shadow: 0 0 0 3px rgba(11, 95, 196, 0.18);
+    }
+
+    /* Nota de ayuda */
+    .buscador__ayuda {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.4;
+        color: #4A5568;
+    }
+
+    /* Escritorio: campo y botón en una sola fila */
+    @media (min-width: 1024px) {
+    .buscador { padding: 26px; width: 77%; }
+
+    .buscador__boton { flex: none; }
+    }
+
+    /* PRE-ALERTAR */
+    .prealerta {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        font-family: 'Barlow', sans-serif;
+        color: #0A1F44;
+    }
+
+    /* Aviso */
+    .prealerta__aviso {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        padding: 12px 14px;
+        background: #E6EFFB;
+        border-radius: 10px;
+        font-size: 14px;
+        line-height: 1.35;
+    }
+    .prealerta__aviso i { color: #0B5FC4; margin-top: 2px; }
+
+    /* Tarjeta */
+    .pa-card {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding: 18px 16px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 2px 10px rgba(10, 31, 68, 0.08);
+    }
+
+    /* Título numerado */
+    .pa-titulo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0;
+        font-family: 'Barlow Condensed', sans-serif;
+        font-style: italic;
+        font-weight: 800;
+        font-size: 22px;
+        text-transform: uppercase;
+    }
+
+    .pa-titulo__num {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: #0A1F44;
+        color: #fff;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Campos */
+    .campo { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+
+    .campo label {
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .campo input,
+    .campo select,
+    .campo textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1.5px solid #CBD2DC;
+    border-radius: 8px;
+    background: #fff;
+    color: #0A1F44;
+    font-family: 'Barlow', sans-serif;
+    font-size: 16px;
+    }
+
+    .campo input,
+    .campo select { height: 46px; padding: 0 12px; }
+
+    .campo textarea { padding: 10px 12px; resize: none; }
+
+    .campo input::placeholder,
+    .campo textarea::placeholder { color: #5B6678; }
+
+    .campo input:focus,
+    .campo select:focus,
+    .campo textarea:focus {
+    outline: none;
+    border-color: #0B5FC4;
+    box-shadow: 0 0 0 3px rgba(11, 95, 196, 0.18);
+    }
+
+    /* Flecha del select */
+    .campo select {
+    appearance: none;
+    padding-right: 40px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%235B6678' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    }
+
+    .fila-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+    /* Chips de servicio */
+    .servicios { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .chip-radio { position: relative; }
+
+    .chip-radio input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+    }
+
+    .chip-radio span {
+    display: flex;
+    align-items: center;
+    height: 38px;
+    padding: 0 16px;
+    border: 1.5px solid #CBD2DC;
+    border-radius: 999px;
+    background: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+    }
+
+    .chip-radio input:checked + span {
+    background: #0A1F44;
+    border-color: #0A1F44;
+    color: #fff;
+    }
+
+    .chip-radio input:focus-visible + span {
+    box-shadow: 0 0 0 3px rgba(11, 95, 196, 0.25);
+    }
+
+    /* Subir fotos */
+    .fotos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 16px;
+    border: 1.5px dashed #9AA8BD;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    }
+
+    .fotos input { display: none; }
+    .fotos i { font-size: 26px; color: #0B5FC4; margin-bottom: 4px; }
+    .fotos strong { font-size: 15px; }
+    .fotos small { font-size: 13px; color: #4A5568; }
+    .fotos:hover { background: #F4F8FD; }
+
+    /* Opciones de entrega */
+    .opcion { position: relative; display: block; }
+
+    .opcion input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+    }
+
+    .opcion__caja {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border: 2px solid #CBD2DC;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+    }
+
+    .opcion__icono {
+        flex: none;
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        background: #E6EFFB;
+        color: #0B5FC4;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .opcion__texto { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+    .opcion__texto strong { font-size: 15px; }
+    .opcion__texto small { font-size: 13px; color: #4A5568; }
+
+    /* Círculo de selección */
+    .opcion__marca {
+        position: relative;
+        flex: none;
+        width: 22px;
+        height: 22px;
+        box-sizing: border-box;
+        border: 2px solid #CBD2DC;
+        border-radius: 50%;
+    }
+
+    .opcion input:checked + .opcion__caja {
+        border-color: #0B5FC4;
+        background: #F0F6FD;
+    }
+
+    .opcion input:checked + .opcion__caja .opcion__marca {
+        background: #0B5FC4;
+        border-color: #0B5FC4;
+    }
+
+    /* Check blanco dentro del círculo */
+    .opcion input:checked + .opcion__caja .opcion__marca::after {
+        content: "";
+        position: absolute;
+        left: 6px;
+        top: 2px;
+        width: 5px;
+        height: 10px;
+        border: solid #fff;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+    }
+
+    .opcion input:focus-visible + .opcion__caja {
+        box-shadow: 0 0 0 3px rgba(11, 95, 196, 0.25);
+    }
+
+    /* Botón enviar y cancelar */
+    .prealerta__enviar {
+        height: 52px;
+        border: 0;
+        border-bottom: 3px solid #D62828;
+        border-radius: 8px;
+        background: #0B5FC4;
+        box-shadow: 0 6px 14px rgba(11, 95, 196, 0.35);
+        color: #fff;
+        font-family: 'Barlow Condensed', sans-serif;
+        font-style: italic;
+        font-weight: 800;
+        font-size: 22px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        cursor: pointer;
+    }
+
+    .prealerta__enviar:hover { background: #0A55B0; }
+
+    .prealerta__cancelar {
+        text-align: center;
+        font-size: 15px;
+        font-weight: 600;
+        color: #0B5FC4;
+        text-decoration: none;
+        min-height: 32px;
+    }
+
+    /* Escritorio: formulario centrado y sin el espacio de la barra inferior */
+    @media (min-width: 1024px) {
+    .prealerta {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 40px 0 56px;
+    }
+
+    .pa-card { padding: 26px; }
+    }
+
+    /* TRACKING */
+    
+    .equipos-grid{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        justify-content: center;
+        align-items: center;
+    }    
+    
+    .content-tittle{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        padding-left: 10px;
+    }
+
+   
+}
+
+/* ==========================================
+   TABLETS Y IPADS
+   Pantallas de 768px (48em)
+   ========================================== */
+@media screen and (min-width: 768px) {
+
+     /* LOGIN */
+    #loader-logo{
+        width: 500px;
+    }
+
+    .container-login{
+        width: 100%;
+        min-height: 100vh; 
+    }
+    .encabezado-login{
+        padding: 45px;
+        padding-bottom: 70px;
+    }
+
+   .encabezado-login h3{
+        background-color: #D62828; 
+        padding:5px;
+        margin-bottom: 10px;
+        width: 115px
+    }
+
+    .form-login{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: fixed;
+        top: 15%;
+        left: 17%;
+        width: 60%;
+        border-radius: 20px;
+        padding: 20px;
+        background-color: #FFFFFF; 
+        z-index: 1000;
+    }  
+    /* DASHBOARD */
+    .encabezado{
+        padding: 30px 20px 40px 40px;
+    }
+
+    .card_content{
+        justify-content: center;
+        width: 360px;
+        height: 180px;
+        padding: 10px;
+        font-size: 32px;
+    }
+
+    .card_content i{
+        font-size: 30px;
+        padding: 15px;
+    }
+
+    .card_content small{
+        font-size: 20px;
+    }
+
+    .titulo{
+        font-size: 24px;
+    }
+
+    .btn-ws {
+        text-decoration: none; 
+        width: 90%;
+        background-color: #E8F7EE;
+        color: #0E6B38;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 1.2rem;
+        padding: 15px;
+    }
+
+    .ws a{
+        font-size: 26px;
+    }
+
+
+    .visita {
+        gap: 12px;
+        padding: 32px 22px;
+    }
+
+    
+    .visita__etiqueta {
+        font-size: 16px;
+    }
+
+    .visita__equipo {
+        font-size: 26px;
+    }
+
+    .visita__fecha {
+        font-size: 18px;
+    }
+
+    .estado {
+        font-size: 16px;
+    }
+
+    /* REPUESTOS */
+    .repuestos-grid-container {
+        grid-template-columns: repeat(4, minmax(140px, 170px)); 
+    }
+    /* NAVBAR */
+    .navbar .nav-link {
+        display: flex;
+        justify-content: center;
+        flex: 1 1 0;
+        min-width: 0;
+        padding: 8px 4px;
+        text-align: center;
+    }
+
+    .navbar .nav {
+        padding: 8px;
+    }
+
+    .none i{
+        font-size: 26px ;
+    }
+
+    .content-tittle{
+        margin-bottom: 20px;
+    }
+    
+
+}
+
+/* ==========================================
+   LAPTOPS Y MONITORES ESTÁNDAR
+   Pantallas >= 1024px (64em)
+   ========================================== */
+@media screen and (min-width: 1024px) {
+   /* LOGIN */
+    #loader-logo{
+        width: 600px;
+    }
+
+    .container-login{
+        flex-direction: row;
+        width: 100%;
+        min-height: 100vh; 
+    }
+    /* login encabezados */
+    .encabezado-login{
+        width: 50%;
+        padding: 40px;
+    }
+
+    .encabezado-login h1,h3,small{
+        margin: 0;
+        color: white;
+    }
+    
+    .encabezado-login h1{
+        font-size: 40px;
+        width: 420px;
+    }
+
+    .encabezado-login h3{
+        font-size: 25px;
+        width: 154px;
+    }
+
+    .encabezado-login small{
+        font-size: 20px;
+        width: 500px;
+    }
+    /* -------------------- */
+    .info{
+        display: flex;
+        flex-direction: column;
+        margin-top: auto;
+        gap: 10px;
+    }
+
+    .icono{
+        color: #ffffff;
+        background-color: #bedcff1e;
+        border: 1px solid #bedcff48;
+    }
+
+    .container-form{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 50%;
+    }
+
+    .form-login{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: static;
+        width: 55%;
+        height: auto;
+        border-radius: 20px;
+        padding: 40px;
+        background-color: #FFFFFF; 
+    } 
+
+    .form-register{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+        width: 80%;
+        height: auto;
+        border-radius: 20px;
+        background-color: #FFFFFF; 
+    }
+
+    .contraseña{
+        text-decoration: none; 
+        color: #4A5568; margin:0; 
+        font-size: 12px; 
+        margin-left: 50%
+    }
+
+    .botones-login{
+        display: flex; 
+        gap:10px; 
+        flex-direction:column; 
+        width:100%
+    }
+
+    .btn-down{
+        display: flex; 
+        gap:10px; 
+        flex-direction:row; 
+        width:100% 
+    }
+
+    .btn-down-phone{
+        display: none;
+    }
+
+    .pie{
+        display: none;
+    }
+
+    .phone{
+        display: flex;
+    }
+
+    .pata {
+        display: flex;
+        margin-top: auto;      /* lo empuja al final de la pantalla */
+        padding: 0 20px 20px;
+        text-align: center;
+        font-size: 12px;
+        color: #5B6678;
+    }
+
+    .encabezado{
+        display: none;
+    }
+
+      /* Anula todo lo del teléfono */
+    nav.navbar {
+        position: sticky;
+        top: 0;
+        bottom: auto;
+        left: auto;
+        transform: none;
+        pointer-events: auto;
+        transition: none;
+        display: block;
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+        padding: 0 64px;
+        gap: 0;
+        border-radius: 0;
+        background: #fff;
+        box-shadow: none;
+        font-family: 'Barlow', sans-serif;
+    }
+
+    nav.navbar::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -6px;
+        height: 6px;
+        background: repeating-linear-gradient(
+        115deg,
+        #D62828 0 14px,
+        #0B5FC4 14px 28px,
+        #0A1F44 28px 34px
+        );
+    }
+
+    .navbar .navbar-menu {
+        width: 100%;
+        height: 100%;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        align-items: center;
+    }
+
+    .navbar .img-navbar {
+        justify-self: start;
+    }
+
+    /* Enlaces */
+    .navbar .nav-pc {
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        justify-self: center;
+        width: auto;
+        gap: 10px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    /* Texto visible, versión de teléfono oculta */
+    .navbar .none1 { display: block; }
+    .navbar .none  { display: none; }
+
+    /* Íconos de la derecha */
+    .navbar .encabezado-btn-pc {
+        display: flex;
+        align-items: center;
+        justify-self: end;
+    }
+
+    .navbar .encabezado-btn-pc a {
+        position: relative;
+        display: flex;
+        align-items: center;
+        color: #0A1F44;
+        font-size: 22px;
+        text-decoration: none;
+        transition: color 0.15s;
+    }
+
+    .navbar .nav-link-inicio {
+        order: -1;
+    }
+
+    .navbar .nav-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100px;            
+        height: 50px    ;            
+        box-sizing: border-box;
+        color: #0A1F44;
+        font-size: 16px;
+        font-weight: 600;
+        text-align: center;
+        text-decoration: none;
+    }
+
+    nav.navbar.oculto {
+        transform: none;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .img-navbar img{
+        display: block;
+        width: 140px;
+        height: auto;
+    }
+
+    /* DASHBOARD */
+    
+    .encabezado-dashboard{
+        display: flex; 
+        justify-content: space-between;
+        background-color:#0A1F44;
+        padding: 40px;  
+    }
+
+    .encabezado-dashboard h1,h3,small{
+        margin: 0;
+        color: white;
+    }
+    
+    .encabezado-dashboard h1{
+        font-size: 30px;
+        width: 420px;
+    }
+
+    .encabezado-dashboard h3{
+        background-color: #D62828; 
+        padding:5px; 
+        margin-bottom: 10px;
+        font-size: 16px;
+        width: 145px;
+    }
+
+    .encabezado-dashboard small{
+        font-size:14px;
+        line-height:1.45;
+        color:#C9D4E6;
+        max-width:520px
+    }
+
+    .visitas-dashboard {
+        width: 100%;
+    }
+
+    .encabezado-btn-pc{
+        display: block;
+    }
+
+    .content-servicios{
+        display: flex;
+        justify-content: space-between;
+        padding: 0 40px 0 40px;
+    }
+
+    .card-servicio{
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+        width: 250px;
+        color: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.26);
+        border-bottom: 4px solid #0B5FC4;
+    }
+
+    .card-servicio a{
+        color: #0B5FC4;
+        text-decoration: none;
+        font-size: 12px;
+    }
+
+    .card-servicio small{
+        color: #3b3b3b;
+    }
+
+    .card-servicio h3{
+        color: #0A1F44;
+        font-weight: 600;
+    }
+
+    /* REPUESTOS */
+    .container{
+        display: none;
+    }
+
+    .container-pc{
+        display: flex;
+        width: 100%;
+    }
+
+    .content-tittle{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        padding: 0 75px 0 75px;
+    }
+
+    .categorias{
+        margin-left: 45px; 
+        margin-top:20px; 
+        width:30%
+    }
+
+    .categorias-repuestos{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 400px;
+        border-radius: 20px;
+        background-color: #FFFFFF;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.527);
+        padding-left: 40px;
+        padding-top: 10px;
+    }
+
+    .categorias-repuestos button{
+        padding: 10px 0 10px 0;
+        color: #3b3b3b;
+        background: transparent;
+        border: 0;
+        text-align: left;
+        font: inherit;
+        cursor: pointer;
+    }
+
+    .categorias-repuestos button[aria-pressed="true"]{
+        color: #0A1F44;
+        font-weight: 700;
+    }
+
+    .categorias-repuestos button:focus-visible{
+        outline: 2px solid #0B5FC4;
+        outline-offset: 2px;
+    }
+
+    .repuestos{
+        display: grid;
+        grid-template-columns: repeat(4, minmax(140px, 170px)); 
+        gap: 10px; 
+        justify-content: center; 
+        width: 100%;
+        margin-top: 20px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 10px;
+    }
+
+    /* PERFIL */
+
+    .content-perfil-pc{
+        display: flex; 
+        flex-direction: column;
+        width: 20%;
+        background-color: white;
+        border-radius: 20px;
+        padding: 30px;
+        gap:10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.26);
+    }
+
+    .content-datos{
+        display: flex; 
+        flex-direction: column;
+        width: 645px;
+        background-color: white;
+        border-radius: 20px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 10px;
+        padding-bottom: 20px;
+        gap:10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.26);
+    }
+
+    .card_content_perfil{
+        width: 183px;
+        height: 40px;
+        padding: 15px;
+        font-weight: 600;
+        gap: 10px;
+    }
+
+    .grid-datos{
+        display: grid;
+        grid-template-columns: repeat(2, 295px); 
+        gap: 10px; 
+    }
+
+    .content-opciones{
+        width: 100%;
+        padding: 1px;  
+        background-color: transparent;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0);
+    }
+    .content-opciones a{
+        text-decoration: none;
+        color: #000;
+        font-weight: 500;
+    }
+    /* VISITAS */
+    .agendar{
+        display: flex; 
+        flex-direction:column; 
+        align-items: center;
+        background-color:#0A1F44; 
+        width: 30%;
+        height: 220px;
+        border-radius: 20px; 
+        padding:20px
+    }
+
+    /* Contenedor: da las esquinas redondeadas y la sombra */
+    .tabla-visitas {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 2px 10px rgba(10, 31, 68, 0.08);
+        overflow: hidden;
+        font-family: 'Barlow', sans-serif;
+        color: #0A1F44;
+    }
+
+    /* Tabla (el selector doble le gana a Bootstrap) */
+    .tabla-visitas .table {
+        width: 600px;
+        margin: 0;
+        border-collapse: collapse;
+        background: transparent;
+    }
+
+    /* Encabezado */
+    .tabla-visitas thead th {
+        padding: 0 24px;
+        height: 48px;
+        background: #F4F6F9;
+        border: 0;
+        font-size: 12px;
+        font-weight: 600;
+        color: #5B6678;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        text-align: left;
+    }
+
+    /* Filas */
+    .tabla-visitas tbody td {
+        padding: 0 24px;
+        height: 64px;
+        border: 0;
+        border-bottom: 1px solid #E3E8EF;
+        background: transparent;
+        font-size: 16px;
+    }
+
+    .tabla-visitas tbody tr:last-child td {
+        border-bottom: 0;
+    }
+
+    .fila-visita {
+        cursor: pointer;
+        transition: background 0.15s;
+    }
+
+    .fila-visita:hover {
+        background: #F4F8FD;
+    }
+
+    .fila-visita:focus-visible {
+        outline: none;
+        background: #F4F8FD;
+        box-shadow: inset 0 0 0 3px rgba(11, 95, 196, 0.25);
+    }
+
+    /* Columnas */
+    .col-equipo {
+        font-family: 'Barlow Condensed', sans-serif;
+        font-style: italic;
+        font-weight: 800;
+        font-size: 24px;
+        white-space: nowrap;
+    }
+
+    .col-fecha {
+        color: #4A5568;
+        white-space: nowrap;
+    }
+
+    .col-fecha i {
+        margin-right: 6px;
+        color: #5B6678;
+    }
+
+    .col-flecha {
+        width: 28px;
+        text-align: right;
+        color: #5B6678;
+    }
+
+    /* Etiqueta de estado */
+    .estado {
+        display: inline-block;
+        padding: 5px 12px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    .estado--pendiente  { background: #FEF3C7; color: #8A4B08; }
+    .estado--en-curso   { background: #E6EFFB; color: #0B5FC4; }
+    .estado--completada { background: #E8F7EE; color: #0E6B38; }
+    .estado--pospuesta  { background: #EEF1F5; color: #4A5568; }
+    .estado--cancelada  { background: #FDE8E8; color: #B01E1E; }
+    /* TRACKING */
+    .card_content{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 445px;
+        height: 55px;
+        padding: 20px;
+        text-decoration: none;
+        gap: 10px;
+        font-size: 22px;
+    }
+
+    .card_content i{
+        font-size: 18px;
+    }
+
+    .card_content small{
+        font-size: 14px;
+    }
+
+    /* Cuadrícula */
+    .equipos-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        padding-left: 50px;
+        padding-right: 50px;
+        gap: 15px;
+    }
+
+    /* Tarjeta */
+    .equipo-card {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        padding: 24px;
+        background: #fff;
+        border-radius: 12px;
+        border-left: 4px solid #0B5FC4;
+        box-shadow: 0 2px 10px rgba(10, 31, 68, 0.08);
+        color: #0A1F44;
+        font-family: 'Barlow', sans-serif;
+    }
+
+    /* Color de la barra lateral según el estado */
+    .equipo-card--en-reparacion { border-left-color: #0B5FC4; }
+    .equipo-card--en-diagnostico { border-left-color: #D97706; }
+    .equipo-card--listo          { border-left-color: #16A34A; }
+
+    /* Encabezado */
+    .equipo-card__encabezado {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    }
+
+    .equipo-card__orden {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #5B6678;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    }
+
+    .equipo-card__nombre {
+    margin: 0;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-style: italic;
+    font-weight: 800;
+    font-size: 28px;
+    line-height: 1.15;
+    }
+
+    /* Etiqueta de estado */
+    .estado {
+    flex: none;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    }
+
+    .estado--en-reparacion  { background: #E6EFFB; color: #0B5FC4; }
+    .estado--en-diagnostico { background: #FEF3C7; color: #8A4B08; }
+    .estado--listo          { background: #E8F7EE; color: #0E6B38; }
+
+    /* Avance */
+    .equipo-card__avance-texto {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 15px;
+    }
+
+    .equipo-card__avance-texto span { color: #4A5568; }
+
+    .barra {
+    height: 8px;
+    background: #E3E8EF;
+    border-radius: 999px;
+    overflow: hidden;
+    }
+
+    .barra__relleno {
+    height: 100%;
+    background: #0B5FC4;
+    border-radius: 999px;
+    transition: width 0.4s ease;
+    }
+
+    /* Entrega */
+    .equipo-card__entrega {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    background: #F4F6F9;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #4A5568;
+    }
+
+    .equipo-card__entrega i { color: #0B5FC4; font-size: 18px; }
+    .equipo-card__entrega strong { color: #0A1F44; }
+
+    /* Botón */
+    .equipo-card__boton {
+    margin-top: auto;               /* lo empuja al fondo si una tarjeta es más alta */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    border: 1.5px solid #0B5FC4;
+    border-radius: 8px;
+    background: #fff;
+    color: #0B5FC4;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+    transition: background 0.15s;
+    }
+
+    .equipo-card__boton:hover { background: #F0F6FD; }
+
+    .equipo-card__boton:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(11, 95, 196, 0.25);
+    }
+
+    
+
+}
+   
+/* ==========================================
+   DESKTOPS GRANDES / FULL HD
+   Pantallas >= 1440px (90em)
+   ========================================== */
+@media screen and (min-width: 1440px) {
+   /* LOGIN */
+    #loader-logo{
+        width: 800px;
+    }
+
+    .container-login{
+        flex-direction: row;
+        width: 100%;
+        min-height: 100vh; 
+    }
+    /* login encabezados */
+    .encabezado-login{
+        width: 50%;
+        padding: 60px;
+    }
+
+    .encabezado-login h1{
+        font-size: 50px;
+        width: 420px;
+    }
+
+    .encabezado-login h3{
+        font-size: 30px;
+        width: 184px;
+    }
+
+    .encabezado-login small{
+        font-size: 25px;
+        width: 500px;
+    }
+    /* -------------------- */
+    .info{
+        gap: 20px;
+    }
+
+    .form-login{
+        width: 60%;
+    } 
+
+    .contraseña{
+        margin-left: 60%
+    }
+
+    /* DASHBOARD */
+    
+    .encabezado-dashboard{
+        padding: 80px;  
+    }
+
+    .encabezado-dashboard h1{
+        font-size: 50px;
+        width: 420px;
+    }
+
+    .encabezado-dashboard h3{
+        font-size: 20px;
+        width: 185px;
+    }
+    
+    .card_content{
+        width: 95%;
+    }
+
+    /* REPUESTOS */
+
+    .categorias{
+        margin-left: 70px; 
+        width:20%
+    }
+
+    .repuestos{
+        grid-template-columns: repeat(6, minmax(140px, 170px)); 
+    }
+
+    /* PERFIL */
+
+    .content-datos{
+        width: 1000px;
+        padding: 10px 40px 20px 40px;
+    }
+
+    .card_content_perfil{
+        width: 318px;
+        height: 50px;
+    }
+
+    .grid-datos{
+        grid-template-columns: repeat(2, 490px); 
+    }
+    /* VISITAS */
+    .agendar{
+        width: 23%;
+    }
+
+    /* Tabla (el selector doble le gana a Bootstrap) */
+    .tabla-visitas .table {
+        width: 1000px;
+       
+    }
+}
+
+/* ==========================================
+   PANTALLAS 4K Y ULTRA-WIDE
+   Pantallas >= 1920px (120em)
+   ========================================== */
+@media screen and (min-width: 1920px) {
+ 
+}
